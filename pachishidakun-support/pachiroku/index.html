@@ -1,0 +1,132 @@
+<title>ぱち録くん - サポート</title>
+<style>
+:root {
+  --bg: #F5F3EE;
+  --surface: #FFFFFF;
+  --text-primary: #211D16;
+  --text-secondary: #6B6559;
+  --text-muted: #948C7C;
+  --accent: #A8752A;
+  --accent-soft: #EFE2C8;
+  --border: rgba(33,29,22,0.12);
+  --border-strong: rgba(33,29,22,0.22);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15130F;
+    --surface: #211D16;
+    --text-primary: #F2EFE7;
+    --text-secondary: #B8B0A0;
+    --text-muted: #877F6E;
+    --accent: #D4A340;
+    --accent-soft: #3A2F16;
+    --border: rgba(242,239,231,0.14);
+    --border-strong: rgba(242,239,231,0.24);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15130F;
+  --surface: #211D16;
+  --text-primary: #F2EFE7;
+  --text-secondary: #B8B0A0;
+  --text-muted: #877F6E;
+  --accent: #D4A340;
+  --accent-soft: #3A2F16;
+  --border: rgba(242,239,231,0.14);
+  --border-strong: rgba(242,239,231,0.24);
+}
+:root[data-theme="light"] {
+  --bg: #F5F3EE;
+  --surface: #FFFFFF;
+  --text-primary: #211D16;
+  --text-secondary: #6B6559;
+  --text-muted: #948C7C;
+  --accent: #A8752A;
+  --accent-soft: #EFE2C8;
+  --border: rgba(33,29,22,0.12);
+  --border-strong: rgba(33,29,22,0.22);
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Segoe UI", sans-serif;
+  line-height: 1.75;
+}
+</style>
+
+<div style="max-width: 640px; margin: 0 auto; padding: 3rem 1.5rem 5rem;">
+
+  <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 2.5rem;">
+    <div style="width: 52px; height: 52px; border-radius: 14px; background: #0a0a0a; display: flex; align-items: center; justify-content: center; font-family: 'SF Mono', Menlo, monospace; font-weight: 800; font-size: 20px; background-image: linear-gradient(180deg, #1c1c1c, #050505); flex-shrink: 0;">
+      <span style="background: linear-gradient(180deg, #fff6d8, #e0a838 50%, #8a5a12); -webkit-background-clip: text; background-clip: text; color: transparent;">¥</span>
+    </div>
+    <div>
+      <div style="font-size: 12px; letter-spacing: 0.08em; color: var(--text-muted); text-transform: uppercase;">Support</div>
+      <div style="font-size: 20px; font-weight: 700;">ぱち録くん</div>
+    </div>
+  </div>
+
+  <h1 style="font-size: 28px; font-weight: 700; text-wrap: balance; margin: 0 0 0.5rem; letter-spacing: -0.01em;">サポート</h1>
+  <p style="color: var(--text-secondary); font-size: 15px; margin: 0 0 2.5rem;">
+    「ぱち録くん」に関するよくあるご質問と、お問い合わせ方法をまとめています。
+  </p>
+
+  <div style="height: 1px; background: var(--border); margin-bottom: 2.5rem;"></div>
+
+  <section style="margin-bottom: 3rem;">
+    <h2 style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.25rem;">よくあるご質問</h2>
+
+    <div style="display: flex; flex-direction: column; gap: 1.75rem;">
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">収支の記録を追加するには?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">「トップ」タブでカレンダーから日付を選び、「イベント追加」から投資額・回収額・機種名・店舗名などを入力して保存してください。記録はタップすると編集、左にスワイプすると削除できます。</p>
+      </div>
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">月ごと・年ごとの収支はどこで確認できますか?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">「収支」タブで「月」「年」「全期間」を切り替えると、それぞれの期間のグラフと収支合計・投資合計・回収合計が確認できます。</p>
+      </div>
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">データのバックアップは取れますか?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">「設定」タブの「バックアップを作成」からデータをファイルとして書き出せます。機種変更時などは、新しい端末で「バックアップを取り込む」から復元してください。取り込みを実行すると、その時点の端末内データは書き出したデータで上書きされます。</p>
+      </div>
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">広告を消すにはどうすればいいですか?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">「設定」タブの「広告を非表示にする」から購入できます(買い切り、¥500)。一度購入すれば、以降すべての広告が表示されなくなります。</p>
+      </div>
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">機種変更後、購入した「広告非表示」を引き継ぐには?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">同じApple IDでサインインした状態で、「設定」タブの「購入を復元」をタップしてください。過去の購入情報を確認し、広告非表示を再度有効にします。</p>
+      </div>
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">入力した収支データはどこに保存されますか?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">すべて端末内にのみ保存されます。外部サーバーへの送信や、他のユーザーへの公開は行いません。</p>
+      </div>
+
+      <div>
+        <p style="font-weight: 700; font-size: 15.5px; margin: 0 0 0.4rem;">このアプリ内で実際のお金のやり取りは発生しますか?</p>
+        <p style="color: var(--text-secondary); font-size: 15px; margin: 0;">記録する投資額・回収額はご自身が入力する数値であり、アプリを通じて実際の入出金は発生しません。アプリ内で課金が発生するのは「広告を非表示にする」の購入のみです。</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div style="height: 1px; background: var(--border); margin-bottom: 2.5rem;"></div>
+
+  <section>
+    <h2 style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.25rem;">お問い合わせ</h2>
+    <div style="background: var(--surface); border: 0.5px solid var(--border-strong); border-radius: 12px; padding: 1.25rem 1.5rem;">
+      <p style="font-size: 15px; color: var(--text-secondary); margin: 0 0 0.75rem;">上記で解決しない場合は、下記までご連絡ください。</p>
+      <a href="mailto:naotoito@charincodive.jp" style="display: inline-block; font-size: 15.5px; font-weight: 700; color: var(--accent); text-decoration: none;">info@charincodive.jp</a>
+    </div>
+  </section>
+
+  <p style="margin-top: 3rem; font-size: 13px; color: var(--text-muted);">© 2026 Charincodive Naoto Ito</p>
+
+</div>
